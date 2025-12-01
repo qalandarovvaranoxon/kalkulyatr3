@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="calculator">
+    <h2>SIMPLE CALCULATOR</h2>
+
+    <input type="text" id="display" disabled>
+
+    <div class="buttons">
+        <button onclick="pressBtn('0')">0</button>
+        <button onclick="pressBtn('1')">1</button>
+        <button onclick="pressBtn('2')">2</button>
+        <button class="operator" onclick="pressBtn('+')">+</button>
+
+        <button onclick="pressBtn('3')">3</button>
+        <button onclick="pressBtn('4')">4</button>
+        <button onclick="pressBtn('5')">5</button>
+        <button class="operator" onclick="pressBtn('-')">-</button>
+
+        <button onclick="pressBtn('6')">6</button>
+        <button onclick="pressBtn('7')">7</button>
+        <button onclick="pressBtn('8')">8</button>
+        <button class="operator" onclick="pressBtn('*')">×</button>
+
+        <button onclick="pressBtn('9')">9</button>
+        <button onclick="toggleSign()">±</button>
+        <button onclick="calculate()">=</button>
+        <button class="operator" onclick="pressBtn('/')">÷</button>
+
+        <button onclick="inverse()">1/x</button>
+        <button onclick="pressBtn('.')">.</button>
+        <button onclick="square()">x²</button>
+        <button class="clear" onclick="clearDisplay()">C</button>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
